@@ -57,3 +57,9 @@ python gesture_surfer.py
 
 ## Safety Note
 PyAutoGUI sends real key presses to the **active** application. Always keep control of the environment when running the script.
+
+## 👨‍💻 Author
+
+Venkat Laxmi Gottam
+
+⭐ If you like this project, don’t forget to star the repo!
