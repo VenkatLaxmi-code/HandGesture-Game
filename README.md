@@ -66,9 +66,6 @@ This project lets you play Subway Surfers (web or desktop) using simple hand ges
 
 ![Hand Gesture Game](assets/HandGesture-Game.jpeg)
 
-## Quick Start
-
-...
 
 ## 👨‍💻 Author
 
