@@ -58,6 +58,18 @@ python gesture_surfer.py
 ## Safety Note
 PyAutoGUI sends real key presses to the **active** application. Always keep control of the environment when running the script.
 
+# Gesture Surfer — Control Subway Surfers with Hand Gestures
+
+This project lets you play Subway Surfers (web or desktop) using simple hand gestures captured from your webcam. It uses OpenCV (video), MediaPipe Hands (gesture landmarks), and PyAutoGUI (to press keys).
+
+## 📸 Demo
+
+![Hand Gesture Game](assets/HandGesture-Game.jpeg)
+
+## Quick Start
+
+...
+
 ## 👨‍💻 Author
 
 Venkat Laxmi Gottam
